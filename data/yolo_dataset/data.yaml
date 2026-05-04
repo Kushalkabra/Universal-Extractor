@@ -1,0 +1,17 @@
+# Placeholder YOLO configuration file
+# Update the paths to point to your actual dataset directories
+
+# It's recommended to use absolute paths to avoid confusion during training
+path: C:/Users/Kushal/Desktop/invoice extractor/data/yolo_dataset
+train: images/train  # train images (relative to 'path')
+val: images/val      # val images (relative to 'path')
+# test: images/test  # test images (optional)
+
+# Classes
+names:
+  0: invoice_number
+  1: date
+  2: total_amount
+  3: seller_details
+  4: customer_details
+  # Update these classes according to your actual annotated dataset

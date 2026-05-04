@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 9
+names: ['address', 'billto', 'company', 'date', 'invoice_number', 'payment_info', 'shipto', 'table', 'total']
+
+roboflow:
+  workspace: kushals-workspace-msgu9
+  project: kushals-workspace-msgu9
+  version: dataset
+  license: Private
+  url: https://app.roboflow.com/kushals-workspace-msgu9/kushals-workspace-msgu9/dataset
