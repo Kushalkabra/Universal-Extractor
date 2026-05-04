@@ -56,6 +56,10 @@ pip install -r requirements.txt
 ```bash
 uvicorn app.main:app --reload
 ```
+In another terminal
+```bash
+streamlit run streamlit_app.py\
+```
 
 ## Endpoints
 
